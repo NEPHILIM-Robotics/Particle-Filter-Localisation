@@ -6,11 +6,7 @@
 
 
 Whats next for this?
-
+First batch of teething issues sovled before commit.
+Next batch of issues to solve: particles clustering around borders of defined map & robot itself currently moving through map features.
 
 Ultimately, a simlarly functioning protoype of this on a real robot & a battery of experiements to determine performance.
-
-
-rewrite: The specific algorithm we'll use is called low-variance resampling. Instead of spinning the wheel 
-1000 times independently (which is noisy), you take one random starting point and step around the wheel in equal intervals. 
-It's more efficient and produces better results.
